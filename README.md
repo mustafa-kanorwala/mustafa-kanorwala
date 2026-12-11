@@ -1,16 +1,33 @@
-## Hi there 👋
+<h1 align="center">Mustafa Kanorwala</h1>
 
-<!--
-**mustafa-kanorwala/mustafa-kanorwala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>AI / ML Engineering Student</b><br>
+  Learning machine learning by building real, honest projects.
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Machine%20Learning-0F766E?style=for-the-badge" alt="Focus">
+  <img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-2563EB?style=for-the-badge" alt="Status">
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧭 About
+
+I'm an engineering student focused on AI and machine learning. This profile is where my real work will live as I build it.
+
+### 📌 Projects
+
+Projects will be added here as I complete them. Everything on this profile is my own work.
+
+### 🎯 Goals
+
+- Build a strong foundation in machine learning
+- Publish well-documented projects
+- Grow into a professional AI/ML engineer
+
+---
+
+<p align="center">
+  <i>Open to feedback and collaboration.</i>
+</p>
